@@ -48,7 +48,7 @@ Linux’ta izinler **üç farklı kullanıcı tipi** için belirlenir:
 Örneğin:
 
 ```
--rwxr-xr-- 1 emre emre 1234 Oct 8 10:00 dosya.txt
+-rwxr-xr-- 1 mert mert 1234 Oct 8 10:00 dosya.txt
 ```
 
 Açıklama:
